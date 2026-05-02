@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gulf Coast Surfaces | Flooring & Surface Contractor | Houston, TX</title>
+<style>
+  :root { --dark: #0a1628; --gold: #b45309; --gray: #4b5563; --light: #fffbeb; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; }
+  nav { background: var(--dark); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+  .logo { color: #fff; font-size: 1.2rem; font-weight: 900; letter-spacing: 1.5px; }
+  .logo span { color: #fcd34d; }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a { color: #99aab5; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  nav a:hover { color: #fcd34d; }
+  .ncta { background: var(--gold); color: #fff !important; padding: 0.45rem 1.2rem; border-radius: 4px; }
+  .hero { background: linear-gradient(155deg, #04090f 0%, var(--dark) 60%, #1a1000 100%); color: #fff; padding: 6rem 2rem 5rem; text-align: center; }
+  .hero-tag { display: inline-block; background: rgba(180,83,9,0.15); border: 1px solid var(--gold); color: #fcd34d; padding: 0.35rem 1.1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 1.5rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.15; margin-bottom: 1.2rem; }
+  .hero h1 span { color: #fcd34d; }
+  .hero p { color: #8fa8bb; font-size: 1.1rem; max-width: 620px; margin: 0 auto 2.5rem; line-height: 1.75; }
+  .hbtns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-g { background: var(--gold); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 700; text-decoration: none; }
+  .btn-ol { border: 2px solid rgba(255,255,255,0.2); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 600; text-decoration: none; }
+  .stats { background: var(--gold); display: flex; justify-content: center; gap: 4rem; padding: 1.5rem; flex-wrap: wrap; color: #fff; }
+  .stat-n { font-size: 1.7rem; font-weight: 900; text-align: center; }
+  .stat-l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.88; text-align: center; }
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .stag { color: var(--gold); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.4rem; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; color: var(--dark); margin-bottom: 0.8rem; }
+  .sub { color: var(--gray); line-height: 1.7; margin-bottom: 3rem; max-width: 600px; }
+  .sbg { background: var(--light); }
+  .sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; }
+  .sc { background: #fff; border-radius: 10px; padding: 2rem; border-top: 4px solid var(--gold); box-shadow: 0 2px 14px rgba(0,0,0,0.06); }
+  .sc-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+  .sc h3 { color: var(--dark); font-size: 1.05rem; margin-bottom: 0.5rem; }
+  .sc p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+  .form-bg { background: #fff; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .fi p { color: var(--gray); line-height: 1.7; margin-top: 1rem; }
+  .fi-facts { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+  .fi-fact { color: var(--gray); font-size: 0.92rem; display: flex; gap: 0.6rem; }
+  .fi-fact::before { content: '→'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+  form { background: var(--light); border-radius: 12px; padding: 2.5rem; }
+  form h3 { color: var(--dark); margin-bottom: 1.5rem; }
+  .fg { margin-bottom: 1rem; }
+  .fg label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem; }
+  .fg input, .fg select, .fg textarea { width: 100%; border: 1.5px solid #cdd; border-radius: 6px; padding: 0.7rem 0.9rem; font-size: 0.95rem; background: #fff; outline: none; transition: border-color 0.2s; }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--gold); }
+  .fg textarea { height: 85px; resize: vertical; }
+  form button { width: 100%; background: var(--gold); color: #fff; border: none; padding: 0.95rem; border-radius: 6px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+  footer { background: #040911; color: #5a7080; padding: 2.5rem 2rem; text-align: center; font-size: 0.85rem; }
+  footer strong { color: #fcd34d; }
+  @media(max-width:768px){ nav ul{display:none;} .form-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">GULF COAST <span>SURFACES</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="ncta">Get a Quote</a></li>
+  </ul>
+</nav>
+<section class="hero">
+  <div class="hero-tag">Flooring & Surface Contractor — Houston, TX</div>
+  <h1>Houston Surface Work.<br><span>Done to Perfection.</span></h1>
+  <p>Gulf Coast Surfaces is a Houston-based flooring and surface contractor delivering professional installation and finishing for commercial and industrial properties throughout the Greater Houston area.</p>
+  <div class="hbtns">
+    <a href="#contact" class="btn-g">Get a Quote</a>
+    <a href="#services" class="btn-ol">Our Services</a>
+  </div>
+</section>
+<div class="stats">
+  <div><div class="stat-n">Houston</div><div class="stat-l">TX Based</div></div>
+  <div><div class="stat-n">Greater Houston</div><div class="stat-l">Coverage</div></div>
+  <div><div class="stat-n">Comm & Ind</div><div class="stat-l">Surfaces</div></div>
+  <div><div class="stat-n">Licensed</div><div class="stat-l">& Insured</div></div>
+</div>
+<section class="sbg" id="services">
+  <div class="container">
+    <div class="stag">What We Do</div>
+    <h2>Flooring & Surface Services</h2>
+    <p class="sub">Gulf Coast Surfaces handles commercial flooring, concrete coatings, and surface finishing for Houston-area businesses and industrial facilities.</p>
+    <div class="sg">
+      <div class="sc"><div class="sc-icon">🏭</div><h3>Industrial Flooring</h3><p>Heavy-duty industrial flooring systems including epoxy coatings, urethane, and anti-slip surfaces for warehouses and plants.</p></div>
+      <div class="sc"><div class="sc-icon">🏢</div><h3>Commercial Flooring</h3><p>Commercial floor installation including polished concrete, LVT, carpet tile, and specialty flooring for offices and retail.</p></div>
+      <div class="sc"><div class="sc-icon">🪣</div><h3>Concrete Coatings</h3><p>Epoxy and polyurea concrete coatings for garages, warehouses, and commercial floors — durable and professional.</p></div>
+      <div class="sc"><div class="sc-icon">🔧</div><h3>Surface Repair</h3><p>Concrete repair, leveling, and surface restoration for existing floors in commercial and industrial settings.</p></div>
+    </div>
+  </div>
+</section>
+<section class="form-bg" id="contact">
+  <div class="container">
+    <div class="form-grid">
+      <div class="fi">
+        <div class="stag">Contact Us</div>
+        <h2>Request a Surface Quote</h2>
+        <p>Contact Gulf Coast Surfaces for a quote on flooring or surface work in Houston or the surrounding area.</p>
+        <div class="fi-facts">
+          <div class="fi-fact">Headquarters: Houston, Texas</div>
+          <div class="fi-fact">Serving Greater Houston area</div>
+          <div class="fi-fact">Commercial and industrial</div>
+          <div class="fi-fact">Licensed, bonded & insured</div>
+        </div>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <h3>Get a Quote</h3>
+        <div class="fg"><label>Name</label><input type="text" placeholder="Your full name" required></div>
+        <div class="fg"><label>Company / Facility</label><input type="text" placeholder="Company or facility name"></div>
+        <div class="fg"><label>Phone</label><input type="tel" placeholder="(713) 555-0100" required></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@company.com"></div>
+        <div class="fg"><label>Service Needed</label>
+          <select>
+            <option>Industrial Flooring</option>
+            <option>Commercial Flooring</option>
+            <option>Concrete Coatings</option>
+            <option>Surface Repair</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Details</label><textarea placeholder="Facility type, square footage, existing surface..."></textarea></div>
+        <button type="submit">Request Quote →</button>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <strong>GULF COAST SURFACES</strong><br>
+  Houston, Texas &nbsp;|&nbsp; Flooring & Surface Contractor<br><br>
+  <span style="opacity:0.4">© 2026 Gulf Coast Surfaces. All rights reserved.</span>
+</footer>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Quote Request Sent!';
+  btn.style.background = '#92400e';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>
